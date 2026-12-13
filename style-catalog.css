@@ -1,0 +1,417 @@
+:root {
+    --green:#66b92e;
+    --green-dark:#5aa427;
+    --grey:#f0f0f0;
+    --grey-2:#e3e3e3;
+    --grey-3:#d1d1d1;
+    --grey-4:#8c8c8c;
+    --dark:#444;
+    --black:#1f1f1f;
+    --error:#ff8a8a;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    font:300 15px/1.4 "Oswald","Arial Narrow",sans-serif;
+    color:var(--black);
+    background:#fff;
+}
+
+img {
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+
+h1,h2,h3,p,ul {
+    margin:0;
+    padding:0;
+}
+
+ul {
+    list-style:none;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+:focus-visible {
+    outline:2px solid var(--green);
+    outline-offset:2px;
+}
+
+.container {
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 36px;
+}
+
+.visually-hidden {
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+}
+
+h1,h2 {
+    font-weight:400;
+    text-transform:uppercase;
+}
+
+h2 {
+    font-size:32px;
+    margin-bottom:24px;
+}
+
+/* Кнопки */
+.button {
+    display:block;
+    width:100%;
+    padding:12px 20px;
+    border:0;
+    background:var(--green);
+    color:#fff;
+    font:400 14px "Oswald","Arial Narrow",sans-serif;
+    text-transform:uppercase;
+    text-align:center;
+    cursor:pointer;
+}
+
+.button:hover {
+    background:var(--green-dark);
+}
+
+.button:active {
+    background:var(--green-dark);
+    color:rgba(255,255,255,.4);
+}
+
+.button-grey {
+    background:var(--grey);
+    color:var(--black);
+    font-size:11px;
+    padding:11px 20px;
+}
+
+.button-grey:hover {
+    background:var(--grey-2);
+}
+
+.button-grey:active {
+    background:var(--grey);
+    color:var(--grey-3);
+}
+
+/* Шапка и меню */
+.header {
+    padding:14px 0;
+}
+
+.header .container {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo {
+    display:block;
+    width:120px;
+    transition:opacity .2s;
+}
+
+.logo:hover {
+    opacity:.75;
+}
+
+.logo:active {
+    opacity:.45;
+}
+
+.burger {
+    display:none;
+}
+
+.menu ul {
+    display:flex;
+    gap:24px;
+}
+
+.menu a {
+    display:inline-block;
+    padding:4px 0;
+    font-size:14px;
+    font-weight:400;
+    text-transform:uppercase;
+    border-bottom:2px solid transparent;
+}
+
+.menu a:hover {
+    color:var(--dark);
+}
+
+.menu a:active {
+    color:#b3b3b3;
+}
+
+.menu a.current {
+    border-bottom-color:var(--green);
+}
+
+/* Карта и контакты */
+.map {
+    position:relative;
+    min-height:340px;
+    background:url("../img/map.svg") center/cover;
+}
+
+.map .container {
+    padding-top:24px;
+}
+
+.dealers {
+    position:relative;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px 28px;
+    max-width:420px;
+    padding:18px 20px;
+    background:#fff;
+    font-size:12px;
+    text-transform:uppercase;
+}
+
+.dealers h3 {
+    font-weight:400;
+    font-size:14px;
+    width:100%;
+}
+
+.dealers address {
+    font-style:normal;
+}
+
+.pin {
+    position:absolute;
+    left:50%;
+    top:60%;
+    width:59px;
+    height:59px;
+    background:url("../img/logo.svg") 0 0/202px 59px no-repeat;
+}
+
+/* нижняя строка */
+.footer {
+    background:var(--grey);
+    padding:20px 0;
+}
+
+.footer .container {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+}
+
+.footer-logo {
+    font-size:20px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.footer-logo span {
+    font-weight:400;
+    color:var(--dark);
+}
+
+.social {
+    display:flex;
+    gap:20px;
+    font-size:14px;
+    color:var(--grey-4);
+}
+
+.social a:hover {
+    color:var(--green);
+}
+
+.social a:active {
+    color:var(--grey-3);
+}
+
+.academy {
+    font-size:12px;
+    color:var(--dark);
+}
+
+.academy:hover {
+    color:var(--green);
+}
+
+/* Каталог */
+.page-title {
+    padding:24px 0 0;
+    font-size:48px;
+    text-transform:none;
+}
+
+.products {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:130px 70px;
+    padding-top:140px;
+    padding-bottom:30px;
+}
+
+.product,.more {
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    padding:158px 35px 37px;
+    text-align:center;
+}
+
+.product {
+    background:var(--grey);
+}
+
+.product img {
+    position:absolute;
+    top:109px;
+    left:50%;
+    width:auto;
+    max-width:none;
+    height:150px;
+    transform:translate(-50%,-100%);
+}
+
+.big img {
+    height:180px;
+}
+
+.product h3,.more h3 {
+    margin:0 -15px 15px;
+    font-size:18px;
+    font-weight:400;
+    line-height:1.1;
+    text-transform:uppercase;
+}
+
+.product h3 span,.more h3 span {
+    display:block;
+}
+
+.product dl {
+    margin:0 0 31px;
+    font:14px/1.4 Arial,Helvetica,sans-serif;
+    text-align:left;
+}
+
+.product dl div {
+    display:flex;
+    justify-content:space-between;
+    padding:5px 0;
+    border-bottom:1px solid var(--grey-2);
+}
+
+.product dt {
+    color:var(--dark);
+}
+
+.product dd {
+    margin:0;
+}
+
+.product .button,.more .button {
+    margin-top:auto;
+}
+
+.more {
+    border:1px solid var(--grey);
+}
+
+.more::before {
+    content:"";
+    position:absolute;
+    top:50px;
+    left:50%;
+    width:46px;
+    height:46px;
+    margin-left:-23px;
+    background:linear-gradient(var(--grey-3),var(--grey-3)) center/1px 100% no-repeat,linear-gradient(var(--grey-3),var(--grey-3)) center/100% 1px no-repeat;
+}
+
+.more p {
+    font:14px/1.4 Arial,Helvetica,sans-serif;
+}
+
+.extra {
+    padding:32px 0 24px;
+}
+
+.extra .container {
+    display:grid;
+    grid-template-columns:1fr 245px;
+    gap:0 40px;
+}
+
+.extra h2 {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    grid-column:1/-1;
+    font-size:18px;
+}
+
+.extra h2::after {
+    content:"";
+    flex:1;
+    height:1px;
+    background:var(--green);
+}
+
+.extra-list li {
+    display:grid;
+    grid-template-columns:1fr 160px 70px 130px;
+    align-items:center;
+    gap:2px 12px;
+    padding:8px 0;
+    font-size:12px;
+    text-transform:uppercase;
+}
+
+.extra-list .button {
+    padding:8px;
+}
+
+.gift {
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    align-items:flex-start;
+    min-height:289px;
+    gap:16px;
+    padding:36px;
+    color:#fff;
+    background:var(--green) url("../img/gift-photo.svg") right center/cover;
+    font-size:12px;
+    text-transform:uppercase;
+}
+
+.gift img {
+    flex:none;
+    width:56px;
+}
+
+.gift p {
+    max-width:220px;
+}
+

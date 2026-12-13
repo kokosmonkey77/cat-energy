@@ -1,0 +1,42 @@
+:root {
+    --green:#66b92e;
+    --green-dark:#5aa427;
+    --grey:#f0f0f0;
+    --grey-2:#e3e3e3;
+    --grey-3:#d1d1d1;
+    --grey-4:#8c8c8c;
+    --dark:#444;
+    --black:#1f1f1f;
+    --error:#ff8a8a;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    font:300 15px/1.4 "Oswald","Arial Narrow",sans-serif;
+    color:var(--black);
+    background:#fff;
+}
+
+img {
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+
+h1,h3,p,ul {
+    margin:0;
+    padding:0;
+}
+
+ul {
+    list-style:none;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Energy — функциональное питание для котов</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-index.css">
+</head>
+<body class="home">
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="img/logo.svg" width="202" height="59" alt="Cat Energy"></a>
+      <input class="menu-toggle visually-hidden" type="checkbox" id="menu-toggle">
+      <label class="burger" for="menu-toggle"><span class="visually-hidden">Открыть меню</span></label>
+      <nav class="menu">
+        <ul>
+          <li>
+            <a href="index.html" class="current" aria-current="page">Главная</a>
+          </li>
+          <li>
+            <a href="catalog.html">Каталог продукции</a>
+          </li>
+          <li>
+            <a href="form.html">Подбор программы</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <h1>Функциональное питание для котов</h1>
+          <p>Занялся собой? Займись котом!</p>
+          <a class="button" href="form.html">Подобрать программу</a>
+        </div>
+        <div class="hero-image">
+          <img src="img/hero-food.svg" width="552" height="499" alt="Упаковка корма Cat Energy Pro с курицей">
+        </div>
+      </div>
+    </section>
+    <section class="programs">
+      <div class="container">
+        <article class="program">
+          <img src="img/cat-sitting.svg" width="100" height="106" alt="">
+          <div>
+            <h2>Похудение</h2>
+            <p>Ваш кот весит больше собаки и почти утратил способность 
+              лазить по деревьям? Пора на диету! Cat Energy Slim поможет 
+              вашему питомцу сбросить лишний вес.</p>
+            <a class="catalog-link" href="catalog.html">Каталог Slim</a>
+          </div>
+        </article>
+        <article class="program">
+          <img src="img/cat-panther.svg" width="134" height="100" alt="">
+          <div>
+            <h2>Набор массы</h2>
+            <p>Заработать авторитет среди дворовых котов и даже собак?
+              Серия Cat Energy Pro поможет вашему коту нарастить 
+              необходимые мышцы!</p>
+            <a class="catalog-link" href="catalog.html">Каталог Pro</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="how">
+      <div class="container">
+        <h2>Как это работает</h2>
+        <ul class="steps">
+        <li data-n="1">
+          <img src="img/step-1.svg" width="80" height="80" alt="">
+          <p>Функциональное питание содержит только полезные вещества.</p>
+        </li>
+        <li data-n="2">
+          <img src="img/step-2.svg" width="80" height="80" alt="">
+          <p>Выпускается в виде порошка, который нужно лишь залить кипятком и готово.</p>
+        </li>
+        <li data-n="3">
+          <img src="img/step-3.svg" width="80" height="80" alt="">
+          <p>Замените один-два приема обычной еды на наше функциональное питание.</p>
+        </li>
+        <li data-n="4">
+          <img src="img/step-4.svg" width="80" height="80" alt="">
+          <p>Уже через месяц наслаждайтесь изменениями к лучшему вашего питомца!</p>
+        </li>
+        </ul>
+      </div>
+    </section>
+    <section class="example">
+      <div class="container">
+        <h2>Живой пример</h2>
+        <div class="example-body">
+          <div class="example-info">
+            <p class="example-text">Борис сбросил 5 кг за 2 месяца, просто заменив свой обычный корм на Cat Energy Slim. Отличный результат без изнуряющих тренировок! При этом он не менял своих привычек и по-прежнему спит по 16 часов в день.</p>
+            <ul class="facts">
+              <li>
+                <b>5 кг</b>
+                снижение веса
+              </li>
+              <li>
+                <b>60 дней</b>
+                затрачено времени
+              </li>
+            </ul>
+            <p class="cost">Затраты на питание: <b>15 000 руб.</b></p>
+          </div>
+          <div class="example-demo">
+            <div class="compare">
+              <img src="img/cat-before.svg" width="365" height="536" alt="Кот до программы">
+              <img src="img/cat-after.svg" width="325" height="654" alt="Кот после программы">
+            </div>
+            <div class="slider">
+              <span>Было</span>
+              <img src="img/slider.svg" width="428" height="40" alt="">
+              <span>Стало</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section class="map">
+    <div class="container">
+      <div class="dealers">
+        <h3>Приглашаем к сотрудничеству дилеров!</h3>
+        <address>ул. Большая Конюшенная, д. 19/8</address>
+        <p>Санкт-Петербург</p>
+      </div>
+    </div>
+    <div class="pin" role="img" aria-label="Cat Energy на карте"></div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <a class="footer-logo" href="index.html">Cat <span>Energy</span></a>
+      <div class="social">
+        <a href="#" aria-label="ВКонтакте">vk</a>
+        <a href="#" aria-label="Instagram">inst</a>
+        <a href="#" aria-label="Facebook">f</a>
+      </div>
+      <a class="academy" href="https://htmlacademy.ru">HTML Academy</a>
+    </div>
+  </footer>
+</body>
+</html>

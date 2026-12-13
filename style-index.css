@@ -1,0 +1,537 @@
+:root {
+    --green:#66b92e;
+    --green-dark:#5aa427;
+    --grey:#f0f0f0;
+    --grey-2:#e3e3e3;
+    --grey-3:#d1d1d1;
+    --grey-4:#8c8c8c;
+    --dark:#444;
+    --black:#1f1f1f;
+    --error:#ff8a8a;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    font:300 15px/1.4 "Oswald","Arial Narrow",sans-serif;
+    color:var(--black);
+    background:#fff;
+}
+
+img {
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+
+h1,h2,h3,p,ul {
+    margin:0;
+    padding:0;
+}
+
+ul {
+    list-style:none;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+:focus-visible {
+    outline:2px solid var(--green);
+    outline-offset:2px;
+}
+
+.container {
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 36px;
+}
+
+.visually-hidden {
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+}
+
+h1,h2 {
+    font-weight:400;
+    text-transform:uppercase;
+}
+
+h2 {
+    font-size:32px;
+    margin-bottom:24px;
+}
+
+/* Кнопки */
+.button {
+    display:block;
+    width:100%;
+    padding:12px 20px;
+    border:0;
+    background:var(--green);
+    color:#fff;
+    font:400 14px "Oswald","Arial Narrow",sans-serif;
+    text-transform:uppercase;
+    text-align:center;
+    cursor:pointer;
+}
+
+.button:hover {
+    background:var(--green-dark);
+}
+
+.button:active {
+    background:var(--green-dark);
+    color:rgba(255,255,255,.4);
+}
+
+/* Шапка и меню */
+.header {
+    padding:14px 0;
+}
+
+.header .container {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo {
+    display:block;
+    width:120px;
+    transition:opacity .2s;
+}
+
+.logo:hover {
+    opacity:.75;
+}
+
+.logo:active {
+    opacity:.45;
+}
+
+.burger {
+    display:none;
+}
+
+.menu ul {
+    display:flex;
+    gap:24px;
+}
+
+.menu a {
+    display:inline-block;
+    padding:4px 0;
+    font-size:14px;
+    font-weight:400;
+    text-transform:uppercase;
+    border-bottom:2px solid transparent;
+}
+
+.menu a:hover {
+    color:var(--dark);
+}
+
+.menu a:active {
+    color:#b3b3b3;
+}
+
+.menu a.current {
+    border-bottom-color:var(--green);
+}
+
+.home .header {
+    position:absolute;
+    left:0;
+    right:0;
+    z-index:2;
+}
+
+.home .header .menu a {
+    color:#fff;
+}
+
+.home .header .menu a:hover {
+    color:rgba(255,255,255,.75);
+}
+
+.home .header .menu a:active {
+    color:rgba(255,255,255,.5);
+}
+
+.home .header .menu a.current {
+    border-bottom-color:#fff;
+}
+
+/* Главный экран */
+.hero {
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(90deg,#fff 49%,var(--green) 49%);
+}
+
+.hero .container {
+    position:relative;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    min-height:480px;
+}
+
+.home .hero .container {
+    padding-top:60px;
+}
+
+.hero-text {
+    padding:40px 0;
+}
+
+.hero h1 {
+    font-size:40px;
+    line-height:1.15;
+    margin-bottom:14px;
+    font-weight:500;
+}
+
+.hero p {
+    text-transform:uppercase;
+    font-size:12px;
+    margin-bottom:20px;
+}
+
+.hero .button {
+    width:auto;
+    display:inline-block;
+}
+
+.hero-image {
+    padding:0;
+}
+
+.hero-image img {
+    width:100%;
+    max-width:552px;
+    margin:0 0 0 -30%;
+}
+
+/* Программы */
+.programs {
+    padding:24px 0;
+}
+
+.programs .container {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.program {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:28px;
+    background:var(--grey);
+}
+
+.program h2 {
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.program p {
+    font-size:12px;
+    margin-bottom:12px;
+}
+
+.program img {
+    flex:none;
+    width:100px;
+}
+
+.catalog-link {
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    font-size:12px;
+    font-weight:400;
+    text-transform:uppercase;
+    transition:gap .2s;
+}
+
+.catalog-link::after {
+    content:"\2192";
+    font-size:18px;
+}
+
+.catalog-link:hover {
+    gap:18px;
+}
+
+.catalog-link:active {
+    color:#b3b3b3;
+}
+
+/* Как это работает */
+.how {
+    padding:16px 0 28px;
+}
+
+.steps {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px 36px;
+}
+
+.steps li {
+    position:relative;
+    z-index:0;
+    display:flex;
+    gap:14px;
+    min-height:150px;
+    padding-bottom:20px;
+    font-size:12px;
+}
+
+.steps img {
+    flex:none;
+    width:44px;
+    height:44px;
+}
+
+.steps li::after {
+    display:block;
+    content:attr(data-n);
+    position:absolute;
+    right:10px;
+    top:-10px;
+    z-index:-1;
+    font-size:170px;
+    font-weight:700;
+    line-height:1;
+    color:var(--grey);
+}
+
+/* Живой пример */
+.example {
+    overflow:hidden;
+    background:linear-gradient(#fff 216px,var(--grey) 216px);
+}
+
+.example h2 {
+    margin:0;
+    padding:98px 0 78px;
+    font-size:40px;
+    line-height:1;
+    text-transform:none;
+}
+
+.example-body {
+    display:grid;
+    grid-template-columns:5fr 7fr;
+    gap:0 24px;
+    align-items:end;
+    padding-bottom:60px;
+}
+
+.example-info {
+    padding-top:72px;
+}
+
+.example-text {
+    max-width:430px;
+    margin-bottom:56px;
+    font-size:13px;
+    line-height:1.6;
+}
+
+.facts {
+    display:flex;
+    gap:20px;
+    margin-bottom:56px;
+}
+
+.facts li {
+    min-width:160px;
+    padding:12px 16px 8px;
+    background:#fff;
+    border:1px solid var(--grey-2);
+    font-size:11px;
+    text-align:center;
+    color:var(--grey-4);
+}
+
+.facts b {
+    display:block;
+    font-size:28px;
+    font-weight:400;
+    line-height:1.2;
+    text-transform:uppercase;
+    color:var(--black);
+}
+
+.cost {
+    display:flex;
+    gap:40px;
+    font-size:15px;
+    text-transform:uppercase;
+}
+
+.cost b {
+    font-weight:300;
+}
+
+.example-demo {
+    position:relative;
+    margin-top:-187px;
+}
+
+.example-demo::before {
+    content:"";
+    position:absolute;
+    top:187px;
+    bottom:-60px;
+    left:calc(50% + 11px);
+    right:-50vw;
+    background:#e9e9e9;
+}
+
+.compare {
+    position:relative;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:end;
+}
+
+.compare img {
+    width:auto;
+    max-width:none;
+    height:480px;
+}
+
+.compare img:first-child {
+    justify-self:end;
+}
+
+.compare img:last-child {
+    justify-self:start;
+}
+
+.slider {
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:24px;
+    max-width:600px;
+    margin:0 auto;
+    padding-top:30px;
+    font-weight:400;
+    text-transform:uppercase;
+    font-size:15px;
+}
+
+.slider img {
+    flex:1 1 0;
+    min-width:0;
+    max-width:428px;
+}
+
+/* Карта и контакты */
+.map {
+    position:relative;
+    min-height:340px;
+    background:url("../img/map.svg") center/cover;
+}
+
+.map .container {
+    padding-top:24px;
+}
+
+.dealers {
+    position:relative;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px 28px;
+    max-width:420px;
+    padding:18px 20px;
+    background:#fff;
+    font-size:12px;
+    text-transform:uppercase;
+}
+
+.dealers h3 {
+    font-weight:400;
+    font-size:14px;
+    width:100%;
+}
+
+.dealers address {
+    font-style:normal;
+}
+
+.pin {
+    position:absolute;
+    left:50%;
+    top:60%;
+    width:59px;
+    height:59px;
+    background:url("../img/logo.svg") 0 0/202px 59px no-repeat;
+}
+
+/* нижняя строка */
+.footer {
+    background:var(--grey);
+    padding:20px 0;
+}
+
+.footer .container {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+}
+
+.footer-logo {
+    font-size:20px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.footer-logo span {
+    font-weight:400;
+    color:var(--dark);
+}
+
+.social {
+    display:flex;
+    gap:20px;
+    font-size:14px;
+    color:var(--grey-4);
+}
+
+.social a:hover {
+    color:var(--green);
+}
+
+.social a:active {
+    color:var(--grey-3);
+}
+
+.academy {
+    font-size:12px;
+    color:var(--dark);
+}
+
+.academy:hover {
+    color:var(--green);
+}
+
